@@ -148,3 +148,30 @@ Independent project, not affiliated with LinkedIn.
 ---
 
 Learning. Building. Improving.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### AI Post Generator
+![AI Post Generator](screenshots/post-generator.png)
+
+### AI Career Intelligence
+![Career Intelligence](screenshots/career-intelligence.png)
+
+### India Job Search
+![India Job Search](screenshots/india-jobs.png)
+
+### AI Job Match
+![AI Job Match](screenshots/job-match.png)
+
+### Resume & ATS Analyzer
+![Resume Analyzer](screenshots/resume-analyzer.png)
+
+### Application Tracker
+![Application Tracker](screenshots/application-tracker.png)
+
+### LinkedIn Post Publisher
+![LinkedIn Publisher](screenshots/linkedin-publisher.png)
+

@@ -3,7 +3,6 @@ from linkedin_callback import connect_linkedin
 from application_tracker import save_job_to_tracker
 from live_job_search import search_jobs
 from career_intelligence import create_career_prompt
-from xmlrpc import server
 from application_tracker import load_applications, add_application, update_status, delete_application
 from job_assistant import  create_job_prompt
 from memory import load_memory, save_memory, get_context, clear_memory

@@ -1,99 +1,55 @@
-
-# 🚀 LinkedIn AI Assistant V7.0
-
-An AI-powered career management and LinkedIn assistant
-built using Python, Streamlit and Gemini AI.
-
-Developed by **Raushan Kumar**.
-
-## ✨ Key Features
-
-- AI-powered LinkedIn Post Generator
-- Direct LinkedIn Post Publishing
-- Secure OAuth 2.0 Authentication
-- LinkedIn Profile Improvement
-- Hashtag Generator
-- 30-Day Content Planner
-- Resume and ATS Analyzer
-- AI Career Intelligence
-- Live Job and Internship Search
-- AI Job Suitability Analyzer
-- Application Tracker
-- Automatic Reminder Notifications
-- AI Memory and Saved History
-- Windows Desktop Application
-- Professional Dark Mode Interface
-
-## 🛠️ Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Python | Backend Development |
-| Streamlit | User Interface |
-| Gemini AI | Artificial Intelligence |
-| LinkedIn API | Authentication and Publishing |
-| Adzuna API | India Job Search |
-| Remotive API | Remote Job Search |
-| PyWebView | Desktop Interface |
-| PyInstaller | EXE Launcher |
-| JSON | Local Data Storage |
-| CSS | Interface Styling |
-
 ## ⚙️ Installation
 
-After the source files are uploaded:
+### Prerequisites
 
-1. Clone this repository.
-2. Create a Python virtual environment.
-3. Install dependencies:
+- Windows 10 or Windows 11
+- Python 3.13
+- Git
+- Required API credentials
 
-   pip install -r requirements.txt
+### 1. Clone the repository
 
-4. Configure the required API credentials
-   in a local .env file.
+```bash
+git clone https://github.com/raushan1819/linkedin-ai-assistant.git
+cd linkedin-ai-assistant
+```
 
-5. Launch the application:
+### 2. Create a virtual environment
 
-   python desktop_app.py
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
 
-## 🔐 Security
+### 3. Install dependencies
 
-- OAuth 2.0 authentication with state verification.
-- API credentials stored locally.
-- Explicit approval before publishing posts.
-- Personal data excluded from the repository.
+```powershell
+python -m pip install -r requirements.txt
+```
 
-## 📌 Current Limitations
+### 4. Configure environment variables
 
-- LinkedIn login is session-based.
-- Text-based LinkedIn publishing only.
-- Desktop launcher requires the project environment.
+```powershell
+Copy-Item .env.example .env
+```
 
-## 🔮 Future Roadmap
+Add your own API credentials to the local `.env` file.
 
-- Secure persistent login
-- Scheduled LinkedIn publishing
-- Image-based posts
-- Voice-controlled AI assistant
-- Advanced career analytics
-- Standalone Windows installer
+Never share or commit your API credentials.
 
-## 👨‍💻 Developer
+For LinkedIn integration, configure the following
+authorized redirect URL in your LinkedIn Developer App:
 
-**Raushan Kumar**
+`http://localhost:8765/callback`
 
-B.Tech Computer Science and Engineering
+### 5. Launch the desktop application
 
-Aspiring Software Developer
+```powershell
+python desktop_app.py
+```
 
-GitHub: https://github.com/raushan1819
+### 6. Alternative browser mode
 
-## 📊 Project Status
-
-Version: 7.0
-
-Personal portfolio project.
-
----
-
-Learning. Building. Improving.
+```powershell
+python -m streamlit run app.py --server.address 127.0.0.1
+```
